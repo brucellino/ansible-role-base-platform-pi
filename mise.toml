@@ -3,7 +3,7 @@
 [tools]
 "github:semrels/semrel" = { version = "0.30.1", asset_pattern = "semrel_*_linux_amd64.tar.gz" }
 
-pipx = "1.20.0"
+pipx = "1.21.1"
 python = "3.15.3"
 "pipx:ansible" = "15.1.0"
 "pipx:ansible-core" = "2.22.1"
