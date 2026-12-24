@@ -1,7 +1,7 @@
 [env]
 
 [tools]
-"github:semrels/semrel" = { version = "0.32.0", asset_pattern = "semrel_*_linux_amd64.tar.gz" }
+"github:semrels/semrel" = { version = "0.32.1", asset_pattern = "semrel_*_linux_amd64.tar.gz" }
 
 pipx = "1.22.0"
 python = "3.15.3"
